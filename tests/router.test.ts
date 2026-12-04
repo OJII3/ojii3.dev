@@ -1,4 +1,4 @@
-import { expect, test } from "bun:test";
+import { expect, test } from "vitest";
 import { getRouter } from "../src/router";
 
 test("router registers all portfolio pages", () => {

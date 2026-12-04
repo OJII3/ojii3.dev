@@ -3,14 +3,15 @@
   "private": true,
   "version": "0.0.1",
   "type": "module",
+  "packageManager": "pnpm@12.26.0",
   "scripts": {
-    "dev": "bun --bun vite",
-    "build": "bun --bun vite build && bun --bun tsc --noEmit",
-    "preview": "bun --bun vite preview",
-    "test": "bun --bun test",
+    "dev": "vite",
+    "build": "vite build && tsc --noEmit",
+    "preview": "vite preview",
+    "test": "vitest run",
     "lint": "biome check .",
     "format": "biome check --write .",
-    "deploy": "nr build && wrangler pages deploy dist/client"
+    "deploy": "pnpm build && wrangler pages deploy dist/client"
   },
   "dependencies": {
     "@tanstack/react-router": "1.170.46",
@@ -33,6 +34,7 @@
     "tailwindcss": "^4.3.5",
     "typescript": "^7.0.2",
     "vite": "^8.4.1",
+    "vitest": "^5.1.2",
     "wrangler": "^4.171.0"
   }
 }
