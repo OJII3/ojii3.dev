@@ -26,12 +26,9 @@
         {
           devShells.default = pkgs.mkShell {
             packages = with pkgs; [
-              bun # as a package manager
+              pnpm # as a package manager
               nodejs-slim # wrangler dev requires nodejs
             ];
-            shellHook = ''
-              bun --version > .bun-version
-            '';
           };
         };
     };

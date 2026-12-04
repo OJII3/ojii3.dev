@@ -33,7 +33,6 @@ Thumbs.db
 
 # Nix
 .direnv/
-.bun-version
 
 tsconfig.tsbuildinfo
 
